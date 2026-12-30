@@ -223,6 +223,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 
 ## L :
 * [https://www.lucidchart.com](https://www.lucidchart.com/) : Flowchart maker and online diagram software.
+* [LobbyClip](https://www.lobbyclip.com/) : Turn two photos into short hotel-lobby-style AI videos for friends, couples or pets. Photo-layout preview is free; video generation is paid.
 * [https://en.lichess.org](https://en.lichess.org/) : Free online open-source chess server. No registration, no ads, no plugin required.
 * [https://librivox.org](https://librivox.org/) : Free public domain audiobooks. :free:
 * [http://lang-8.com](http://lang-8.com/) : Write in a language that you’re learning and native speakers will correct your mistakes.
